@@ -1,0 +1,52 @@
+@if (preloaderVisible()) {
+  <app-preloader />
+}
+
+<!-- Custom Cursor -->
+<app-cursor />
+
+<!-- ===================================================== -->
+<!-- Fixed Fullscreen Frame Background -->
+<!-- ===================================================== -->
+<div class="fixed inset-0 z-0 overflow-hidden">
+  <app-frame-player />
+</div>
+
+<!-- Cinematic Overlay -->
+<div
+  class="fixed inset-0 z-10 pointer-events-none
+         bg-gradient-to-b
+         from-black/70
+         via-black/30
+         to-black/80">
+</div>
+
+<!-- Optional Background Effects -->
+<div class="fixed inset-0 z-20 pointer-events-none">
+  <app-background-effects />
+</div>
+
+<!-- ===================================================== -->
+<!-- Website Content -->
+<!-- ===================================================== -->
+<div class="relative z-30">
+
+  <!-- Navbar -->
+  <app-navbar />
+
+  <!-- Hero -->
+  <app-hero />
+
+  <!-- Collections -->
+  <app-collections />
+
+  <!-- About -->
+  <app-about />
+
+  <!-- Journal -->
+  <!-- <app-journal /> -->
+
+  <!-- Footer -->
+  <app-footer />
+
+</div>
